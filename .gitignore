@@ -1,0 +1,16 @@
+﻿# .NET (backend - ListaDeEmpleadosAngular)
+ListaDeEmpleadosAngular/**/bin/
+ListaDeEmpleadosAngular/**/obj/
+ListaDeEmpleadosAngular/**/.vs/
+*.user
+
+# Angular / Node (frontend - ListaAngular)
+ListaAngular/node_modules/
+ListaAngular/dist/
+ListaAngular/.angular/
+
+# Archivos sensibles
+ListaDeEmpleadosAngular/**/appsettings.Development.json
+
+# Otros
+*.log
